@@ -1,0 +1,132 @@
+@import url(http://fonts.googleapis.com/earlyaccess/alefhebrew.css);
+/*@import url(https://fonts.googleapis.com/css?family=Alef);*/
+@import url(http://fonts.googleapis.com/earlyaccess/opensanshebrew.css);
+@import url(http://fonts.googleapis.com/earlyaccess/opensanshebrewcondensed.css);
+
+* {
+    direction: rtl;
+}
+body {
+background: #f5f5f5;
+margin:0;
+padding:0;
+}
+/* Menu */
+.heading {
+    background: rgba(235, 235, 235, .80);
+    width: 100%;
+}
+.name {
+    font-family: open sans hebrew condensed;
+    font-size: 45pt;
+    margin-right: 25px;
+    font-weight: bold;
+    color: #dba535;
+    border-bottom: 3px solid #ffd800;
+    padding: 0px 15px 0px 15px;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    font-family: 'Open Sans Hebrew';
+}
+
+li {
+    float: right;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover:not(.active) {
+    background-color: #111;
+}
+
+.active {
+    background-color: #4CAF50;
+}
+/* END Menu */
+.center {
+    text-align: center;
+}
+#description {
+    font-family: 'Open Sans Hebrew';
+    margin-top: 20px;
+}
+#remember-me-input {
+    cursor: pointer;
+    width: 15px;
+    height: 15px;
+    margin: -1px 4px 0 0;
+    vertical-align: middle;
+}
+.index-login {
+    background: rgba(235, 235, 235, .80);
+    width: 50%;
+    border-radius: 5px;
+    padding: 25px;
+    font-family: 'Open Sans Hebrew';
+    margin: 0 auto;
+}
+#index-login {
+    padding: 5px;
+    font-size: 16pt;
+    font-family: 'Open Sans Hebrew';
+    border-radius: 4px;
+    border: initial;
+    width: 60%;
+    outline: none;
+}
+#index-submit {
+    padding: 5px;
+    width: 60%;
+    background: rgba(76, 175, 80, .70);
+    font-family: 'Open Sans Hebrew condensed';
+    font-size: 18pt;
+    border: initial;
+    border-radius: 4px;
+    outline: none;
+}
+.index-login-title {
+    font-family: 'Open Sans Hebrew';
+    font-size: 26pt;
+    color: rgba(76, 175, 80, .95);
+    border-bottom: 3px solid #4CAF50;
+    padding: 0px 15px 0px 15px;
+}
+.login-msg {
+    font-family:  'Open Sans Hebrew';
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 16pt;
+    margin-top: 20px;
+    border: 1px solid transparent;
+}
+.error {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+.success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+.warning {
+    color: #8a6d3b;
+    background-color: #fcf8e3;
+    border-color: #faebcc;
+}
+.info {
+    color: #31708f;
+    background-color: #d9edf7;
+    border-color: #bce8f1;
+}
